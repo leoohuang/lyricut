@@ -1,0 +1,19 @@
+{
+  "name": "lyricut",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node smoke.cjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/zhi-mang-xing": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "lucide": "^1.94.0",
+    "mediabunny": "^1.66.8",
+    "playwright": "^1.66.1",
+    "yaml": "^2.9.1"
+  },
+  "type": "commonjs"
+}
